@@ -11,7 +11,7 @@ Como testar:
 
 Este tutorial considera que você já tem tanto o Python quanto alguma IDE para o uso e teste.
 
-Clone o repositório no GitBash com: git clone https://github.com
+Clone o repositório no GitBash com: git clone https://github.com/davif-18/Sales-Data-Analyzer/
 
 Na pasta mãe, onde o clone do repositório foi armazenado, crie um ambiente virtual (venv).
 
